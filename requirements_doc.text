@@ -1,23 +1,21 @@
-# Flight Delays, Cancellations, and Performance Analysis (2019–2023)
+Flight Delays, Cancellations, and Performance Analysis (2019–2023)
 
-**Dataset**  
+Dataset:
 https://www.kaggle.com/datasets/patrickzel/flight-delay-and-cancellation-dataset-2019-2023
 
----
 
-## Project Idea
+Project Idea
 This project aims to investigate flight delays and cancellations across the U.S. aviation network using large-scale historical flight data. It focuses on identifying temporal and operational patterns, analyzing variations in performance across airlines, airports, and flight routes, and examining the factors associated with flight disruptions. The project will also explore how distributed data processing and analytics can reveal operational insights and support data-driven decision-making in the aviation sector.
 
 The central analytical objective is to understand where, when, and under what operational conditions flight disruptions are more likely to occur, while exploring the potential for predicting flight delays or cancellations.
 
----
 
-## Flight Delay and Cancellation Analysis (2019–2023)
+Flight Delay and Cancellation Analysis (2019–2023)
 
-### 1. Problem Definition
+1. Problem Definition
 What factors are associated with flight delays and cancellations in the United States, and can significant arrival delays be predicted before departure to support better decision-making by airlines, airports, and passengers?
 
-### 2. Unified Analytical Questions
+2. Unified Analytical Questions
 The project will address the following ten analytical questions:
 
 1. Which airlines exhibit the highest average arrival delays, cancellation rates, and variability in arrival delays?

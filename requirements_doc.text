@@ -1,0 +1,32 @@
+# Flight Delays, Cancellations, and Performance Analysis (2019–2023)
+
+**Dataset**  
+https://www.kaggle.com/datasets/patrickzel/flight-delay-and-cancellation-dataset-2019-2023
+
+---
+
+## Project Idea
+This project aims to investigate flight delays and cancellations across the U.S. aviation network using large-scale historical flight data. It focuses on identifying temporal and operational patterns, analyzing variations in performance across airlines, airports, and flight routes, and examining the factors associated with flight disruptions. The project will also explore how distributed data processing and analytics can reveal operational insights and support data-driven decision-making in the aviation sector.
+
+The central analytical objective is to understand where, when, and under what operational conditions flight disruptions are more likely to occur, while exploring the potential for predicting flight delays or cancellations.
+
+---
+
+## Flight Delay and Cancellation Analysis (2019–2023)
+
+### 1. Problem Definition
+What factors are associated with flight delays and cancellations in the United States, and can significant arrival delays be predicted before departure to support better decision-making by airlines, airports, and passengers?
+
+### 2. Unified Analytical Questions
+The project will address the following ten analytical questions:
+
+1. Which airlines exhibit the highest average arrival delays, cancellation rates, and variability in arrival delays?
+2. How do flight delays vary across months, days of the week, and scheduled departure hours?
+3. Which origin airports and flight routes experience the highest average arrival delays, considering only airports and routes with at least 100 flights?
+4. What is the contribution of each recorded delay cause to total delay minutes among delayed flights?
+5. What are the most frequent cancellation reasons, and how have cancellation and diversion rates changed over the years, particularly during 2020?
+6. What is the relationship between flight distance and arrival delays, and to what extent do flights recover departure delays before arrival?
+7. How is taxi-out duration associated with arrival delays, and which origin airports have the longest average taxi-out times?
+8. How did the proportion of delayed flights change after 2020 compared with 2019, using the same calendar months for a fair comparison?
+9. What proportion of flights that depart late still arrive on time, defined as arriving no more than 15 minutes after the scheduled arrival time?
+10. What is the extent and distribution of missing values, duplicate records, and outliers in the dataset, and how do data-cleaning decisions affect the analytical results?

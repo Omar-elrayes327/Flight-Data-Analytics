@@ -1,0 +1,21 @@
+# Dataset
+data/
+
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+
+# System
+.DS_Store
+Thumbs.db

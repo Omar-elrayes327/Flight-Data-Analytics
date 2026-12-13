@@ -1,0 +1,19 @@
+AIRLINE,total_flights,valid_arrivals,avg_arr_delay,cancellation_rate_pct
+Alaska Airlines Inc.,3240,3172,0.4451,1.9136
+Allegiant Air,1737,1654,14.0314,4.6632
+American Airlines Inc.,12678,12256,6.747,3.0525
+Delta Air Lines Inc.,13503,13264,1.079,1.6367
+Endeavor Air Inc.,3814,3735,-1.4027,1.8878
+Envoy Air,4099,3976,3.3063,2.7812
+ExpressJet Airlines LLC d/b/a aha!,637,600,8.2167,5.8085
+Frontier Airlines Inc.,2194,2149,11.0168,1.9599
+Hawaiian Airlines Inc.,1069,1055,4.5346,1.2161
+Horizon Air,639,629,4.5628,1.5649
+JetBlue Airways,3704,3602,13.5403,2.6188
+Mesa Airlines Inc.,2119,2038,7.2444,3.7282
+PSA Airlines Inc.,3595,3465,2.9547,3.3102
+Republic Airline,4863,4705,0.3505,2.9817
+SkyWest Airlines Inc.,11569,11288,4.8996,2.1091
+Southwest Airlines Co.,18911,18261,3.1974,3.2944
+Spirit Air Lines,3186,3114,9.1217,2.0402
+United Air Lines Inc.,8443,8242,4.8144,2.1793

@@ -1,0 +1,5 @@
+input,rows,read_s_median,compute_s_median,total_s_median,total_s_min,total_s_max,output_file
+flights_100000.csv,100000,0.335,0.018,0.353,0.203,0.603,pandas_out_100000.csv
+flights_500000.csv,500000,0.77,0.065,0.86,0.829,1.045,pandas_out_500000.csv
+flights_1000000.csv,1000000,1.473,0.117,1.589,1.561,1.645,pandas_out_1000000.csv
+flights_3000000.csv,3000000,4.248,0.327,4.575,4.394,5.061,pandas_out_3000000.csv

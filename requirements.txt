@@ -8,3 +8,4 @@ ipykernel
 kagglehub
 psutil
 py4j
+pyspark

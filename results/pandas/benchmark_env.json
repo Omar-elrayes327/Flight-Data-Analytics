@@ -1,0 +1,8 @@
+{
+  "os": "Windows-10-10.0.19045-SP0",
+  "python": "3.12.10",
+  "pandas": "2.3.3",
+  "cpu_count": 4,
+  "processor": "Intel64 Family 6 Model 142 Stepping 9, GenuineIntel",
+  "ram_gb": 7.9
+}

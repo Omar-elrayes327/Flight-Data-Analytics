@@ -7,3 +7,4 @@ jupyter
 ipykernel
 kagglehub
 psutil
+py4j

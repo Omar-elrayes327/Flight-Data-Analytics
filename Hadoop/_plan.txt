@@ -1,0 +1,14 @@
+phase3_partB_mapreduce/
+├── data/                   # الداتا النظيفة وتقسيمات الـ 10%, 25%, 50%, 100%
+├── src/
+│   ├── prepare_data.py     # تجهيز الداتا من ريبو عمر وتقسيمها لأحجام
+│   ├── mapper.py           # كود الـ Mapper
+│   ├── combiner.py         # كود الـ Combiner
+│   ├── reducer.py          # كود الـ Reducer
+│   └── validate_results.py # مقارنة مخرجات Hadoop بـ Pandas للتأكد من الدقة
+├── scripts/
+│   └── run_benchmark.sh    # سكربت التشغيل الأوتوماتيك + حساب الوقت + حفظ الـ Logs
+├── outputs/                # مخرجات Hadoop لكل حجم (part-00000)
+├── logs/                   # سجلات التنفيذ (Hadoop stderr + execution_times.csv)
+├── env/                    # ملفات توثيق البيئة (environment_info.txt, python_packages.txt)
+└── DOCUMENTATION_PART_B.md # شرح بشري جاهز للتقرير

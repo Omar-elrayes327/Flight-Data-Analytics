@@ -1,0 +1,20 @@
+2026-12-14 23:10:02,093 | INFO | START | framework=PySpark DataFrame | op=Q2 | run_id=run_20261214T210949Z_ee1d60 | input=Flight-Data-Analytics\Data\flights_clean_sampled_45pct.csv
+2026-12-14 23:10:02,291 | ERROR | ERROR | framework=PySpark DataFrame | op=Q2 | AnalysisException: [UNRESOLVED_COLUMN.WITH_SUGGESTION] A column, variable, or function parameter with name `DAY_OF_WEEK` cannot be resolved. Did you mean one of the following? [`DAY_NAME`, `AIRLINE`, `ARR_DELAY`, `CANCELLED`, `DELAY_DUE_NAS`]. SQLSTATE: 42703;
+'Aggregate ['DAY_OF_WEEK, DAY_NAME#19], ['DAY_OF_WEEK, DAY_NAME#19, count(1) AS TOTAL_FLIGHTS#305L, round(avg(ARR_DELAY#24), 2) AS AVG_ARR_DELAY#306]
++- Relation [YEAR#17,MONTH#18,DAY_NAME#19,DEP_HOUR#20,AIRLINE#21,ORIGIN#22,DEST#23,ARR_DELAY#24,DEP_DELAY#25,DISTANCE#26,TAXI_OUT#27,TAXI_IN#28,CANCELLED#29,DIVERTED#30,CANCELLATION_CODE#31,DELAY_DIFFERENCE#32,FLIGHT_DISTANCE_CATEGORY#33,DELAY_DUE_CARRIER#34,DELAY_DUE_WEATHER#35,DELAY_DUE_NAS#36,DELAY_DUE_SECURITY#37,DELAY_DUE_LATE_AIRCRAFT#38] csv
+Traceback (most recent call last):
+  File "<string>", line 154, in track_question
+  File "<string>", line 24, in <module>
+  File "C:\Users\Omar-Elrayes\AppData\Local\Programs\Python\Python311\Lib\site-packages\pyspark\sql\group.py", line 190, in agg
+    jdf = self._jgd.agg(exprs[0]._jc, _to_seq(self.session._sc, [c._jc for c in exprs[1:]]))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Omar-Elrayes\AppData\Local\Programs\Python\Python311\Lib\site-packages\py4j\java_gateway.py", line 1362, in __call__
+    return_value = get_return_value(
+                   ^^^^^^^^^^^^^^^^^
+  File "C:\Users\Omar-Elrayes\AppData\Local\Programs\Python\Python311\Lib\site-packages\pyspark\errors\exceptions\captured.py", line 262, in deco
+    raise converted from None
+pyspark.errors.exceptions.captured.AnalysisException: [UNRESOLVED_COLUMN.WITH_SUGGESTION] A column, variable, or function parameter with name `DAY_OF_WEEK` cannot be resolved. Did you mean one of the following? [`DAY_NAME`, `AIRLINE`, `ARR_DELAY`, `CANCELLED`, `DELAY_DUE_NAS`]. SQLSTATE: 42703;
+'Aggregate ['DAY_OF_WEEK, DAY_NAME#19], ['DAY_OF_WEEK, DAY_NAME#19, count(1) AS TOTAL_FLIGHTS#305L, round(avg(ARR_DELAY#24), 2) AS AVG_ARR_DELAY#306]
++- Relation [YEAR#17,MONTH#18,DAY_NAME#19,DEP_HOUR#20,AIRLINE#21,ORIGIN#22,DEST#23,ARR_DELAY#24,DEP_DELAY#25,DISTANCE#26,TAXI_OUT#27,TAXI_IN#28,CANCELLED#29,DIVERTED#30,CANCELLATION_CODE#31,DELAY_DIFFERENCE#32,FLIGHT_DISTANCE_CATEGORY#33,DELAY_DUE_CARRIER#34,DELAY_DUE_WEATHER#35,DELAY_DUE_NAS#36,DELAY_DUE_SECURITY#37,DELAY_DUE_LATE_AIRCRAFT#38] csv
+
+2026-12-14 23:10:02,339 | INFO | END | status=FAILED | processing_s=0.210447 | total_s=0.210447 | metrics=Flight-Data-Analytics\Performance_Metrics\metrics_pyspark_dataframe_q2_run_20261214T210949Z_ee1d60_20261214_211002.json

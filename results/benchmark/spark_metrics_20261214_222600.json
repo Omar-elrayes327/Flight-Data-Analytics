@@ -1,0 +1,11 @@
+{
+  "timestamp": "20261214_222600",
+  "pyspark_rdd": {
+    "status": "NOT_EXECUTED_LOCALLY",
+    "reason": "pyspark is not installed in local Windows Python environment; implemented in phase_2_data_processing_eda_(2).ipynb"
+  },
+  "pyspark_dataframe": {
+    "status": "NOT_EXECUTED_LOCALLY",
+    "reason": "pyspark is not installed in local Windows Python environment; implemented in phase_2_data_processing_eda_(2).ipynb"
+  }
+}

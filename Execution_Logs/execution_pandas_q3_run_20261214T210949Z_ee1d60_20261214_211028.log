@@ -1,0 +1,2 @@
+2026-12-14 23:10:28,264 | INFO | START | framework=Pandas | op=Q3 | run_id=run_20261214T210949Z_ee1d60 | input=Flight-Data-Analytics\Data\flights_clean_sampled_45pct.csv
+2026-12-14 23:10:28,496 | INFO | END | status=SUCCESS | processing_s=0.230804 | total_s=0.230804 | metrics=Flight-Data-Analytics\Performance_Metrics\metrics_pandas_q3_run_20261214T210949Z_ee1d60_20261214_211028.json

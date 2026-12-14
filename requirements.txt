@@ -1,7 +1,9 @@
 pyspark==4.3.0
 pandas<3.0
+numpy
 matplotlib
 seaborn
 jupyter
 ipykernel
 kagglehub
+psutil

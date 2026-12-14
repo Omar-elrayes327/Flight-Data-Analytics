@@ -1,0 +1,7 @@
+2026-12-14 23:10:05,443 | INFO | START | framework=PySpark DataFrame | op=Q4 | run_id=run_20261214T210949Z_ee1d60 | input=Flight-Data-Analytics\Data\flights_clean_sampled_45pct.csv
+2026-12-14 23:10:05,443 | ERROR | ERROR | framework=PySpark DataFrame | op=Q4 | NameError: name 'delay_cause_columns' is not defined
+Traceback (most recent call last):
+  File "<string>", line 154, in track_question
+  File "<string>", line 6, in <module>
+NameError: name 'delay_cause_columns' is not defined
+2026-12-14 23:10:05,475 | INFO | END | status=FAILED | processing_s=0.008862 | total_s=0.008862 | metrics=Flight-Data-Analytics\Performance_Metrics\metrics_pyspark_dataframe_q4_run_20261214T210949Z_ee1d60_20261214_211005.json

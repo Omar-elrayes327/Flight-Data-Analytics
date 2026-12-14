@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "method": "Independent streaming standard-library recomputation of Q1-Q9",
+  "source_records": 1233608,
+  "numerical_comparisons": 8661,
+  "maximum_absolute_difference": 0.0,
+  "tolerance": "1e-7 relative, with absolute floor 1e-7",
+  "source_sha256_note": "The execution runner verifies the source checksum before and after jobs"
+}

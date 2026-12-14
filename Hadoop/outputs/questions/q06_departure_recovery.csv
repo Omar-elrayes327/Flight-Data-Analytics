@@ -1,0 +1,2 @@
+entity,any_recovery_rate_pct,average_arrival_delay_min,average_departure_delay_min,average_net_delay_recovered_min,average_positive_recovery_when_recovered_min,flights_with_any_recovery,late_departures_gt0
+ALL,75.53028132079655,12.277035831499495,19.24607053836463,6.969034706865136,12.025985647046191,279385,369898

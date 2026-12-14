@@ -1,0 +1,2 @@
+entity,arrival_and_departure_delay,distance,note,taxi_out
+RULES,value < -60 or value > 180 minutes,value > 3000 miles,Counts only; no records were changed or removed,value > 60 minutes

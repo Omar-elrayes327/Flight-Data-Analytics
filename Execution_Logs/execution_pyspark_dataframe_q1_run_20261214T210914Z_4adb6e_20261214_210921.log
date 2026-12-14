@@ -1,0 +1,2 @@
+2026-12-14 23:09:21,405 | INFO | START | framework=PySpark DataFrame | op=Q1 | run_id=run_20261214T210914Z_4adb6e | input=Flight-Data-Analytics\Data\flights_clean_sampled_45pct.csv
+2026-12-14 23:09:27,176 | INFO | END | status=SUCCESS | processing_s=5.761296 | total_s=12.886181 | metrics=Flight-Data-Analytics\Performance_Metrics\metrics_pyspark_dataframe_q1_run_20261214T210914Z_4adb6e_20261214_210921.json

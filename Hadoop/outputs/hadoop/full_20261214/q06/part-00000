@@ -1,0 +1,5 @@
+distance_bucket	LONG_>1500	{"average_arrival_delay_min": -5.200346470333478, "average_distance_miles": 2059.830022986974, "flights": 150085}
+distance_bucket	MEDIUM_500_1500	{"average_arrival_delay_min": -3.8392520509069032, "average_distance_miles": 870.7790784659893, "flights": 634963}
+distance_bucket	SHORT_<500	{"average_arrival_delay_min": -4.487502229356162, "average_distance_miles": 304.83449705724985, "flights": 448560}
+distance_correlation	ALL	{"average_arrival_delay_min": -4.2405618316353335, "average_distance_miles": 809.6564281360043, "pearson_r": -0.010192954954260487, "sample_size": 1233608}
+departure_recovery	ALL	{"any_recovery_rate_pct": 75.53028132079655, "average_arrival_delay_min": 12.277035831499495, "average_departure_delay_min": 19.24607053836463, "average_net_delay_recovered_min": 6.969034706865136, "average_positive_recovery_when_recovered_min": 12.025985647046191, "flights_with_any_recovery": 279385, "late_departures_gt0": 369898}

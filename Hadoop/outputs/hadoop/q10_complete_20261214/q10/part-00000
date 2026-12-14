@@ -1,0 +1,28 @@
+missing	airline	{"missing_rate_pct": 0.0, "missing_records": 0, "total_records": 1233608}
+missing	arr_delay	{"missing_rate_pct": 0.0, "missing_records": 0, "total_records": 1233608}
+missing	cancellation_code	{"missing_rate_pct": 0.0, "missing_records": 0, "total_records": 1233608}
+missing	cancelled	{"missing_rate_pct": 0.0, "missing_records": 0, "total_records": 1233608}
+missing	day_name	{"missing_rate_pct": 0.0, "missing_records": 0, "total_records": 1233608}
+missing	delay_difference	{"missing_rate_pct": 0.0, "missing_records": 0, "total_records": 1233608}
+missing	delay_due_carrier	{"missing_rate_pct": 0.0, "missing_records": 0, "total_records": 1233608}
+missing	delay_due_late_aircraft	{"missing_rate_pct": 0.0, "missing_records": 0, "total_records": 1233608}
+missing	delay_due_nas	{"missing_rate_pct": 0.0, "missing_records": 0, "total_records": 1233608}
+missing	delay_due_security	{"missing_rate_pct": 0.0, "missing_records": 0, "total_records": 1233608}
+missing	delay_due_weather	{"missing_rate_pct": 0.0, "missing_records": 0, "total_records": 1233608}
+missing	dep_delay	{"missing_rate_pct": 0.0, "missing_records": 0, "total_records": 1233608}
+missing	dep_hour	{"missing_rate_pct": 0.0, "missing_records": 0, "total_records": 1233608}
+missing	dest	{"missing_rate_pct": 0.0, "missing_records": 0, "total_records": 1233608}
+missing	distance	{"missing_rate_pct": 0.0, "missing_records": 0, "total_records": 1233608}
+missing	diverted	{"missing_rate_pct": 0.0, "missing_records": 0, "total_records": 1233608}
+missing	flight_distance_category	{"missing_rate_pct": 0.0, "missing_records": 0, "total_records": 1233608}
+missing	month	{"missing_rate_pct": 0.0, "missing_records": 0, "total_records": 1233608}
+missing	origin	{"missing_rate_pct": 0.0, "missing_records": 0, "total_records": 1233608}
+missing	taxi_in	{"missing_rate_pct": 0.0, "missing_records": 0, "total_records": 1233608}
+missing	taxi_out	{"missing_rate_pct": 0.0, "missing_records": 0, "total_records": 1233608}
+missing	year	{"missing_rate_pct": 0.0, "missing_records": 0, "total_records": 1233608}
+outlier	ARR_DELAY_OUTSIDE_-60_180	{"outlier_rate_pct": 0.020427883087658315, "outlier_records": 252, "total_records": 1233608}
+outlier	DEP_DELAY_OUTSIDE_-60_180	{"outlier_rate_pct": 0.0004863781687537694, "outlier_records": 6, "total_records": 1233608}
+outlier	DISTANCE_GT_3000	{"outlier_rate_pct": 0.197550599542156, "outlier_records": 2437, "total_records": 1233608}
+outlier	TAXI_OUT_GT_60	{"outlier_rate_pct": 0.1926057548264927, "outlier_records": 2376, "total_records": 1233608}
+duplicates	EXACT_FULL_ROW	{"definition": "Occurrences beyond the first among byte-for-byte equivalent parsed CSV fields", "duplicate_excess_rate_pct": 0.0004863781687537694, "duplicate_excess_records": 6, "duplicate_groups": 6, "total_records": 1233608}
+outlier_definition	RULES	{"arrival_and_departure_delay": "value < -60 or value > 180 minutes", "distance": "value > 3000 miles", "note": "Counts only; no records were changed or removed", "taxi_out": "value > 60 minutes"}

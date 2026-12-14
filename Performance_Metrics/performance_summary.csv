@@ -1,0 +1,122 @@
+framework,question_id,run_id,status,start_timestamp,end_timestamp,processing_time_s,load_time_s,total_execution_time_s,input_dataset,output_location,system_cpu_pct,process_rss_bytes_before,process_rss_bytes_after,disk_read_bytes,disk_write_bytes,spark_stages,spark_tasks,spark_failed_tasks,spark_shuffle_read_bytes,spark_shuffle_write_bytes,spark_memory_spilled,spark_disk_spilled,error
+PySpark DataFrame,Q1,run_20261214T210914Z_4adb6e,SUCCESS,2026-12-14T21:09:21.405272+00:00,2026-12-14T21:09:27.166042+00:00,5.761296,7.124885,12.886181,Flight-Data-Analytics\Data\flights_clean_sampled_45pct.csv,Flight-Data-Analytics\Results,67.6,83021824,92794880,3637760,6156288,0,,,,,,,
+PySpark DataFrame,Q2,run_20261214T210914Z_4adb6e,FAILED,2026-12-14T21:09:27.187532+00:00,2026-12-14T21:09:27.412444+00:00,0.224711,,0.224711,Flight-Data-Analytics\Data\flights_clean_sampled_45pct.csv,Flight-Data-Analytics\Results,54.9,92852224,93466624,0,4096,0,,,,,,,"AnalysisException: [UNRESOLVED_COLUMN.WITH_SUGGESTION] A column, variable, or function parameter with name `DAY_OF_WEEK` cannot be resolved. Did you mean one of the following? [`DAY_NAME`, `AIRLINE`, `ARR_DELAY`, `CANCELLED`, `DELAY_DUE_NAS`]. SQLSTATE: 42703;
+'Aggregate ['DAY_OF_WEEK, DAY_NAME#19], ['DAY_OF_WEEK, DAY_NAME#19, count(1) AS TOTAL_FLIGHTS#305L, round(avg(ARR_DELAY#24), 2) AS AVG_ARR_DELAY#306]
++- Relation [YEAR#17,MONTH#18,DAY_NAME#19,DEP_HOUR#20,AIRLINE#21,ORIGIN#22,DEST#23,ARR_DELAY#24,DEP_DELAY#25,DISTANCE#26,TAXI_OUT#27,TAXI_IN#28,CANCELLED#29,DIVERTED#30,CANCELLATION_CODE#31,DELAY_DIFFERENCE#32,FLIGHT_DISTANCE_CATEGORY#33,DELAY_DUE_CARRIER#34,DELAY_DUE_WEATHER#35,DELAY_DUE_NAS#36,DELAY_DUE_SECURITY#37,DELAY_DUE_LATE_AIRCRAFT#38] csv
+"
+PySpark DataFrame,Q1,run_20261214T210949Z_ee1d60,SUCCESS,2026-12-14T21:09:56.529105+00:00,2026-12-14T21:10:02.059289+00:00,5.530074,7.247506,12.777579,Flight-Data-Analytics\Data\flights_clean_sampled_45pct.csv,Flight-Data-Analytics\Results,78.1,82915328,92909568,0,7606272,0,,,,,,,
+PySpark DataFrame,Q2,run_20261214T210949Z_ee1d60,FAILED,2026-12-14T21:10:02.093514+00:00,2026-12-14T21:10:02.303995+00:00,0.210447,,0.210447,Flight-Data-Analytics\Data\flights_clean_sampled_45pct.csv,Flight-Data-Analytics\Results,33.5,92971008,93458432,0,4096,0,,,,,,,"AnalysisException: [UNRESOLVED_COLUMN.WITH_SUGGESTION] A column, variable, or function parameter with name `DAY_OF_WEEK` cannot be resolved. Did you mean one of the following? [`DAY_NAME`, `AIRLINE`, `ARR_DELAY`, `CANCELLED`, `DELAY_DUE_NAS`]. SQLSTATE: 42703;
+'Aggregate ['DAY_OF_WEEK, DAY_NAME#19], ['DAY_OF_WEEK, DAY_NAME#19, count(1) AS TOTAL_FLIGHTS#305L, round(avg(ARR_DELAY#24), 2) AS AVG_ARR_DELAY#306]
++- Relation [YEAR#17,MONTH#18,DAY_NAME#19,DEP_HOUR#20,AIRLINE#21,ORIGIN#22,DEST#23,ARR_DELAY#24,DEP_DELAY#25,DISTANCE#26,TAXI_OUT#27,TAXI_IN#28,CANCELLED#29,DIVERTED#30,CANCELLATION_CODE#31,DELAY_DIFFERENCE#32,FLIGHT_DISTANCE_CATEGORY#33,DELAY_DUE_CARRIER#34,DELAY_DUE_WEATHER#35,DELAY_DUE_NAS#36,DELAY_DUE_SECURITY#37,DELAY_DUE_LATE_AIRCRAFT#38] csv
+"
+PySpark DataFrame,Q3,run_20261214T210949Z_ee1d60,SUCCESS,2026-12-14T21:10:02.373013+00:00,2026-12-14T21:10:05.407528+00:00,3.034659,,3.034659,Flight-Data-Analytics\Data\flights_clean_sampled_45pct.csv,Flight-Data-Analytics\Results,82.9,93474816,93528064,0,5021696,0,,,,,,,
+PySpark DataFrame,Q4,run_20261214T210949Z_ee1d60,FAILED,2026-12-14T21:10:05.443169+00:00,2026-12-14T21:10:05.452228+00:00,0.008862,,0.008862,Flight-Data-Analytics\Data\flights_clean_sampled_45pct.csv,Flight-Data-Analytics\Results,91.7,93528064,93528064,0,4096,0,,,,,,,NameError: name 'delay_cause_columns' is not defined
+PySpark DataFrame,Q5,run_20261214T210949Z_ee1d60,SUCCESS,2026-12-14T21:10:05.489845+00:00,2026-12-14T21:10:07.897015+00:00,2.406908,,2.406908,Flight-Data-Analytics\Data\flights_clean_sampled_45pct.csv,Flight-Data-Analytics\Results,91.1,93528064,93560832,32768,3026944,0,,,,,,,
+PySpark DataFrame,Q6,run_20261214T210949Z_ee1d60,SUCCESS,2026-12-14T21:10:07.948656+00:00,2026-12-14T21:10:11.492756+00:00,3.544059,,3.544059,Flight-Data-Analytics\Data\flights_clean_sampled_45pct.csv,Flight-Data-Analytics\Results,85.3,93564928,93667328,94208,6176768,0,,,,,,,
+PySpark DataFrame,Q7,run_20261214T210949Z_ee1d60,SUCCESS,2026-12-14T21:10:11.584029+00:00,2026-12-14T21:10:15.065248+00:00,3.481762,,3.481762,Flight-Data-Analytics\Data\flights_clean_sampled_45pct.csv,Flight-Data-Analytics\Results,91.3,93683712,93683712,253952,4653056,0,,,,,,,
+PySpark DataFrame,Q8,run_20261214T210949Z_ee1d60,SUCCESS,2026-12-14T21:10:15.147783+00:00,2026-12-14T21:10:18.827415+00:00,3.679368,,3.679368,Flight-Data-Analytics\Data\flights_clean_sampled_45pct.csv,Flight-Data-Analytics\Results,91.0,93687808,93691904,360448,7856128,0,,,,,,,
+PySpark DataFrame,Q9,run_20261214T210949Z_ee1d60,SUCCESS,2026-12-14T21:10:18.861563+00:00,2026-12-14T21:10:19.840273+00:00,0.979022,,0.979022,Flight-Data-Analytics\Data\flights_clean_sampled_45pct.csv,Flight-Data-Analytics\Results,85.1,93691904,93696000,0,1228800,0,,,,,,,
+Pandas,Q1,run_20261214T210949Z_ee1d60,SUCCESS,2026-12-14T21:10:27.508565+00:00,2026-12-14T21:10:27.653089+00:00,0.144151,4.507281,4.651432,Flight-Data-Analytics\Data\flights_clean_sampled_45pct.csv,Flight-Data-Analytics\Results,38.0,370540544,400629760,65536,0,,,,,,,,
+Pandas,Q2,run_20261214T210949Z_ee1d60,SUCCESS,2026-12-14T21:10:27.659138+00:00,2026-12-14T21:10:28.258917+00:00,0.599276,,0.599276,Flight-Data-Analytics\Data\flights_clean_sampled_45pct.csv,Flight-Data-Analytics\Results,25.8,400633856,413798400,135168,184320,,,,,,,,
+Pandas,Q3,run_20261214T210949Z_ee1d60,SUCCESS,2026-12-14T21:10:28.263644+00:00,2026-12-14T21:10:28.494656+00:00,0.230804,,0.230804,Flight-Data-Analytics\Data\flights_clean_sampled_45pct.csv,Flight-Data-Analytics\Results,32.7,413798400,413839360,8192,0,,,,,,,,
+Pandas,Q4,run_20261214T210949Z_ee1d60,SUCCESS,2026-12-14T21:10:28.498655+00:00,2026-12-14T21:10:28.604168+00:00,0.105481,,0.105481,Flight-Data-Analytics\Data\flights_clean_sampled_45pct.csv,Flight-Data-Analytics\Results,24.7,413839360,441491456,0,0,,,,,,,,
+Pandas,Q5,run_20261214T210949Z_ee1d60,SUCCESS,2026-12-14T21:10:28.610796+00:00,2026-12-14T21:10:28.733352+00:00,0.122282,,0.122282,Flight-Data-Analytics\Data\flights_clean_sampled_45pct.csv,Flight-Data-Analytics\Results,23.4,441491456,441937920,0,0,,,,,,,,
+Pandas,Q6,run_20261214T210949Z_ee1d60,SUCCESS,2026-12-14T21:10:28.737347+00:00,2026-12-14T21:10:28.920513+00:00,0.183331,,0.183331,Flight-Data-Analytics\Data\flights_clean_sampled_45pct.csv,Flight-Data-Analytics\Results,37.9,441937920,441962496,0,0,,,,,,,,
+Pandas,Q7,run_20261214T210949Z_ee1d60,SUCCESS,2026-12-14T21:10:28.938563+00:00,2026-12-14T21:10:29.035574+00:00,0.096405,,0.096405,Flight-Data-Analytics\Data\flights_clean_sampled_45pct.csv,Flight-Data-Analytics\Results,45.8,441966592,441970688,0,0,,,,,,,,
+Pandas,Q8,run_20261214T210949Z_ee1d60,SUCCESS,2026-12-14T21:10:29.047565+00:00,2026-12-14T21:10:29.998309+00:00,0.950374,,0.950374,Flight-Data-Analytics\Data\flights_clean_sampled_45pct.csv,Flight-Data-Analytics\Results,35.1,441970688,657190912,0,36864,,,,,,,,
+Pandas,Q9,run_20261214T210949Z_ee1d60,SUCCESS,2026-12-14T21:10:30.003275+00:00,2026-12-14T21:10:30.076288+00:00,0.072393,,0.072393,Flight-Data-Analytics\Data\flights_clean_sampled_45pct.csv,Flight-Data-Analytics\Results,50.8,657195008,683986944,0,0,,,,,,,,
+PySpark RDD,rdd_setup_and_cache,run_20261214T210949Z_ee1d60,FAILED,2026-12-14T21:10:30.102958+00:00,2026-12-14T21:10:43.106292+00:00,13.002743,,13.002743,Flight-Data-Analytics\Data\flights_clean_sampled_45pct.csv,Flight-Data-Analytics\Results,37.8,684195840,684802048,1823232,9197056,0,,,,,,,"Py4JJavaError: An error occurred while calling z:org.apache.spark.api.python.PythonRDD.collectAndServe.
+: org.apache.spark.SparkException: Job aborted due to stage failure: Task 6 in stage 59.0 failed 1 times, most recent failure: Lost task 6.0 in stage 59.0 (TID 278) (DESKTOP-SM116BT executor driver): org.apache.spark.SparkException: Python worker failed to connect back.
+	at org.apache.spark.api.python.PythonWorkerFactory.createSimpleWorker(PythonWorkerFactory.scala:328)
+	at org.apache.spark.api.python.PythonWorkerFactory.create(PythonWorkerFactory.scala:179)
+	at org.apache.spark.SparkEnv.createPythonWorker(SparkEnv.scala:326)
+	at org.apache.spark.api.python.BasePythonRunner.compute(PythonRunner.scala:637)
+	at org.apache.spark.api.python.PythonRDD.compute(PythonRDD.scala:73)
+	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:374)
+	at org.apache.spark.rdd.RDD.iterator(RDD.scala:338)
+	at org.apache.spark.scheduler.ResultTask.runTask(ResultTask.scala:93)
+	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:240)
+	at org.apache.spark.scheduler.Task.run(Task.scala:147)
+	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:903)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:86)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:83)
+	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:97)
+	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:906)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+Caused by: java.net.SocketTimeoutException: Timed out while waiting for the Python worker to connect back
+	at org.apache.spark.api.python.PythonWorkerFactory.createSimpleWorker(PythonWorkerFactory.scala:310)
+	... 17 more
+
+Driver stacktrace:
+	at org.apache.spark.scheduler.DAGScheduler.$anonfun$abortStage$3(DAGScheduler.scala:4568)
+	at scala.Option.getOrElse(Option.scala:201)
+	at org.apache.spark.scheduler.DAGScheduler.$anonfun$abortStage$2(DAGScheduler.scala:4568)
+	at org.apache.spark.scheduler.DAGScheduler.$anonfun$abortStage$2$adapted(DAGScheduler.scala:4560)
+	at scala.collection.immutable.List.foreach(List.scala:323)
+	at org.apache.spark.scheduler.DAGScheduler.abortStage(DAGScheduler.scala:4560)
+	at org.apache.spark.scheduler.DAGScheduler.$anonfun$handleTaskSetFailed$1(DAGScheduler.scala:2054)
+	at org.apache.spark.scheduler.DAGScheduler.$anonfun$handleTaskSetFailed$1$adapted(DAGScheduler.scala:2054)
+	at scala.Option.foreach(Option.scala:437)
+	at org.apache.spark.scheduler.DAGScheduler.handleTaskSetFailed(DAGScheduler.scala:2054)
+	at org.apache.spark.scheduler.DAGSchedulerEventProcessLoop.doOnReceive(DAGScheduler.scala:4839)
+	at org.apache.spark.scheduler.DAGSchedulerEventProcessLoop.onReceive(DAGScheduler.scala:4767)
+	at org.apache.spark.scheduler.DAGSchedulerEventProcessLoop.onReceive(DAGScheduler.scala:4756)
+	at org.apache.spark.util.EventLoop$$anon$1.run(EventLoop.scala:50)
+	at org.apache.spark.scheduler.DAGScheduler.runJob(DAGScheduler.scala:1549)
+	at org.apache.spark.SparkContext.runJob(SparkContext.scala:2499)
+	at org.apache.spark.SparkContext.runJob(SparkContext.scala:2520)
+	at org.apache.spark.SparkContext.runJob(SparkContext.scala:2539)
+	at org.apache.spark.SparkContext.runJob(SparkContext.scala:2564)
+	at org.apache.spark.rdd.RDD.$anonfun$collect$1(RDD.scala:1123)
+	at org.apache.spark.rdd.RDDOperationScope$.withScope(RDDOperationScope.scala:169)
+	at org.apache.spark.rdd.RDDOperationScope$.withScope(RDDOperationScope.scala:134)
+	at org.apache.spark.rdd.RDDOperationScope$.withScope(RDDOperationScope.scala:112)
+	at org.apache.spark.rdd.RDD.withScope(RDD.scala:467)
+	at org.apache.spark.rdd.RDD.collect(RDD.scala:1122)
+	at org.apache.spark.api.python.PythonRDD$.collectAndServe(PythonRDD.scala:232)
+	at org.apache.spark.api.python.PythonRDD.collectAndServe(PythonRDD.scala)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at py4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)
+	at py4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)
+	at py4j.Gateway.invoke(Gateway.java:282)
+	at py4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)
+	at py4j.commands.CallCommand.execute(CallCommand.java:79)
+	at py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:184)
+	at py4j.ClientServerConnection.run(ClientServerConnection.java:108)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+Caused by: org.apache.spark.SparkException: Python worker failed to connect back.
+	at org.apache.spark.api.python.PythonWorkerFactory.createSimpleWorker(PythonWorkerFactory.scala:328)
+	at org.apache.spark.api.python.PythonWorkerFactory.create(PythonWorkerFactory.scala:179)
+	at org.apache.spark.SparkEnv.createPythonWorker(SparkEnv.scala:326)
+	at org.apache.spark.api.python.BasePythonRunner.compute(PythonRunner.scala:637)
+	at org.apache.spark.api.python.PythonRDD.compute(PythonRDD.scala:73)
+	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:374)
+	at org.apache.spark.rdd.RDD.iterator(RDD.scala:338)
+	at org.apache.spark.scheduler.ResultTask.runTask(ResultTask.scala:93)
+	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:240)
+	at org.apache.spark.scheduler.Task.run(Task.scala:147)
+	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:903)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:86)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:83)
+	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:97)
+	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:906)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	... 1 more
+Caused by: java.net.SocketTimeoutException: Timed out while waiting for the Python worker to connect back
+	at org.apache.spark.api.python.PythonWorkerFactory.createSimpleWorker(PythonWorkerFactory.scala:310)
+	... 17 more
+"
+PySpark RDD,Q2,run_20261214T210949Z_ee1d60,FAILED,2026-12-14T21:10:43.141161+00:00,2026-12-14T21:10:43.141161+00:00,0.000511,,0.000511,Flight-Data-Analytics\Data\flights_clean_sampled_45pct.csv,Flight-Data-Analytics\Results,58.3,684851200,684855296,0,0,0,,,,,,,NameError: name 'flights_rdd' is not defined
+PySpark RDD,Q3,run_20261214T210949Z_ee1d60,FAILED,2026-12-14T21:10:43.174873+00:00,2026-12-14T21:10:43.174873+00:00,0.00073,,0.00073,Flight-Data-Analytics\Data\flights_clean_sampled_45pct.csv,Flight-Data-Analytics\Results,25.0,684859392,684863488,0,0,0,,,,,,,NameError: name 'flights_rdd' is not defined
+PySpark RDD,Q4,run_20261214T210949Z_ee1d60,FAILED,2026-12-14T21:10:43.231257+00:00,2026-12-14T21:10:43.231257+00:00,0.000591,,0.000591,Flight-Data-Analytics\Data\flights_clean_sampled_45pct.csv,Flight-Data-Analytics\Results,0.0,684867584,684867584,0,0,0,,,,,,,NameError: name 'flights_rdd' is not defined
+PySpark RDD,Q5,run_20261214T210949Z_ee1d60,FAILED,2026-12-14T21:10:43.285403+00:00,2026-12-14T21:10:43.286417+00:00,0.000648,,0.000648,Flight-Data-Analytics\Data\flights_clean_sampled_45pct.csv,Flight-Data-Analytics\Results,6.2,684867584,684867584,0,0,0,,,,,,,NameError: name 'flights_rdd' is not defined
+PySpark RDD,Q6,run_20261214T210949Z_ee1d60,FAILED,2026-12-14T21:10:43.315466+00:00,2026-12-14T21:10:43.316466+00:00,0.000461,,0.000461,Flight-Data-Analytics\Data\flights_clean_sampled_45pct.csv,Flight-Data-Analytics\Results,41.7,684871680,684871680,0,0,0,,,,,,,NameError: name 'flights_rdd' is not defined
+PySpark RDD,Q7,run_20261214T210949Z_ee1d60,FAILED,2026-12-14T21:10:43.363771+00:00,2026-12-14T21:10:43.363771+00:00,0.000575,,0.000575,Flight-Data-Analytics\Data\flights_clean_sampled_45pct.csv,Flight-Data-Analytics\Results,50.0,684871680,684888064,0,0,0,,,,,,,NameError: name 'flights_rdd' is not defined
+PySpark RDD,Q8,run_20261214T210949Z_ee1d60,FAILED,2026-12-14T21:10:43.392890+00:00,2026-12-14T21:10:43.393898+00:00,0.000687,,0.000687,Flight-Data-Analytics\Data\flights_clean_sampled_45pct.csv,Flight-Data-Analytics\Results,66.7,684896256,684900352,0,0,0,,,,,,,NameError: name 'flights_rdd' is not defined
+PySpark RDD,Q9,run_20261214T210949Z_ee1d60,FAILED,2026-12-14T21:10:43.442457+00:00,2026-12-14T21:10:43.443476+00:00,0.000965,,0.000965,Flight-Data-Analytics\Data\flights_clean_sampled_45pct.csv,Flight-Data-Analytics\Results,12.5,684900352,684900352,0,0,0,,,,,,,NameError: name 'flights_rdd' is not defined

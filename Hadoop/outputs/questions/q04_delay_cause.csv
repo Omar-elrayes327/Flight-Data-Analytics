@@ -1,0 +1,6 @@
+entity,contribution_pct,delayed_flights_with_positive_cause,delayed_flights_with_recorded_cause,total_delay_minutes
+LATE_AIRCRAFT,41.910814463055125,77841,153433,2216295.0
+CARRIER,34.64322494828977,92017,153433,1831976.0
+NAS,23.445960588655105,74468,153433,1239851.0
+SECURITY,0.0,0,153433,0.0
+WEATHER,0.0,0,153433,0.0

@@ -1,0 +1,25 @@
+{
+  "timestamp": "20261214_222600",
+  "environment": {
+    "os": "Windows-10-10.0.19045-SP0",
+    "python": "3.12.10",
+    "pandas": "2.3.3",
+    "cpu_count": 4,
+    "processor": "Intel64 Family 6 Model 142 Stepping 9, GenuineIntel",
+    "ram_gb": 7.9
+  },
+  "frameworks": {
+    "Pandas": "Actual measurements from results/pandas/benchmark_pandas.csv",
+    "Hadoop MapReduce": "Actual measurements from Hadoop/logs/q01..q09/metrics.json (Q1-Q9)",
+    "PySpark RDD": "Code present in notebook; not executed locally (pyspark missing)",
+    "PySpark DataFrame": "Code present in notebook; not executed locally (pyspark missing)"
+  },
+  "artifacts": [
+    "benchmark_summary.csv",
+    "performance_metrics_pandas_20261214_222600.csv",
+    "performance_metrics_hadoop_20261214_222600.csv",
+    "resource_usage_hadoop_20261214_222600.csv",
+    "hadoop_counters_20261214_222600.json",
+    "spark_metrics_20261214_222600.json"
+  ]
+}

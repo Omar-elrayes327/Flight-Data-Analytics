@@ -1,0 +1,2 @@
+entity,definition,duplicate_excess_rate_pct,duplicate_excess_records,duplicate_groups,total_records
+EXACT_FULL_ROW,Occurrences beyond the first among byte-for-byte equivalent parsed CSV fields,0.0004863781687537694,6,6,1233608

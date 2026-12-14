@@ -1,0 +1,19 @@
+airline	Alaska Airlines Inc.	{"arrived_within_15_min": 7775, "late_departures_gt0": 12203, "on_time_arrival_rate_pct": 63.71384085880521}
+airline	Allegiant Air	{"arrived_within_15_min": 3241, "late_departures_gt0": 6491, "on_time_arrival_rate_pct": 49.930673239870586}
+airline	American Airlines Inc.	{"arrived_within_15_min": 30134, "late_departures_gt0": 47620, "on_time_arrival_rate_pct": 63.28013439731205}
+airline	Delta Air Lines Inc.	{"arrived_within_15_min": 31936, "late_departures_gt0": 45601, "on_time_arrival_rate_pct": 70.03355189579176}
+airline	Endeavor Air Inc.	{"arrived_within_15_min": 4485, "late_departures_gt0": 7486, "on_time_arrival_rate_pct": 59.91183542612878}
+airline	Envoy Air	{"arrived_within_15_min": 6603, "late_departures_gt0": 11008, "on_time_arrival_rate_pct": 59.98364825581395}
+airline	ExpressJet Airlines LLC d/b/a aha!	{"arrived_within_15_min": 662, "late_departures_gt0": 1412, "on_time_arrival_rate_pct": 46.88385269121813}
+airline	Frontier Airlines Inc.	{"arrived_within_15_min": 4649, "late_departures_gt0": 8809, "on_time_arrival_rate_pct": 52.77557043932342}
+airline	Hawaiian Airlines Inc.	{"arrived_within_15_min": 3293, "late_departures_gt0": 4891, "on_time_arrival_rate_pct": 67.32774483745655}
+airline	Horizon Air	{"arrived_within_15_min": 1556, "late_departures_gt0": 2314, "on_time_arrival_rate_pct": 67.2428694900605}
+airline	JetBlue Airways	{"arrived_within_15_min": 8521, "late_departures_gt0": 15650, "on_time_arrival_rate_pct": 54.44728434504792}
+airline	Mesa Airlines Inc.	{"arrived_within_15_min": 3325, "late_departures_gt0": 5605, "on_time_arrival_rate_pct": 59.32203389830508}
+airline	PSA Airlines Inc.	{"arrived_within_15_min": 6077, "late_departures_gt0": 10166, "on_time_arrival_rate_pct": 59.77769034035019}
+airline	Republic Airline	{"arrived_within_15_min": 5525, "late_departures_gt0": 9856, "on_time_arrival_rate_pct": 56.05722402597403}
+airline	SkyWest Airlines Inc.	{"arrived_within_15_min": 17319, "late_departures_gt0": 27484, "on_time_arrival_rate_pct": 63.01484500072769}
+airline	Southwest Airlines Co.	{"arrived_within_15_min": 74657, "late_departures_gt0": 109256, "on_time_arrival_rate_pct": 68.33217397671524}
+airline	Spirit Air Lines	{"arrived_within_15_min": 7263, "late_departures_gt0": 11835, "on_time_arrival_rate_pct": 61.368821292775664}
+airline	United Air Lines Inc.	{"arrived_within_15_min": 21303, "late_departures_gt0": 32211, "on_time_arrival_rate_pct": 66.13579212070411}
+overall	ALL	{"arrived_within_15_min": 238324, "late_departures_gt0": 369898, "on_time_arrival_rate_pct": 64.42965358017616}

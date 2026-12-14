@@ -27,4 +27,4 @@ The project will address the following ten analytical questions:
 7. How is taxi-out duration associated with arrival delays, and which origin airports have the longest average taxi-out times?
 8. How did the proportion of delayed flights change after 2020 compared with 2019, using the same calendar months for a fair comparison?
 9. What proportion of flights that depart late still arrive on time, defined as arriving no more than 15 minutes after the scheduled arrival time?
-10. What is the extent and distribution of missing values, duplicate records, and outliers in the dataset, and how do data-cleaning decisions affect the analytical results?
+

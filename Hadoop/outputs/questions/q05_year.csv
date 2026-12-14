@@ -1,0 +1,6 @@
+entity,cancellation_rate_pct,cancelled_flights,diversion_rate_pct,diverted_flights,total_flights
+2019,0.0,0,0.0,0,312036
+2020,0.0,0,0.0,0,196127
+2021,0.0,0,0.0,0,255260
+2022,0.0,0,0.0,0,281271
+2023,0.0,0,0.0,0,188914

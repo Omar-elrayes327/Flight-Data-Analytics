@@ -1,0 +1,5 @@
+delay_cause	CARRIER	{"contribution_pct": 34.64322494828977, "delayed_flights_with_positive_cause": 92017, "delayed_flights_with_recorded_cause": 153433, "total_delay_minutes": 1831976.0}
+delay_cause	LATE_AIRCRAFT	{"contribution_pct": 41.910814463055125, "delayed_flights_with_positive_cause": 77841, "delayed_flights_with_recorded_cause": 153433, "total_delay_minutes": 2216295.0}
+delay_cause	NAS	{"contribution_pct": 23.445960588655105, "delayed_flights_with_positive_cause": 74468, "delayed_flights_with_recorded_cause": 153433, "total_delay_minutes": 1239851.0}
+delay_cause	SECURITY	{"contribution_pct": 0.0, "delayed_flights_with_positive_cause": 0, "delayed_flights_with_recorded_cause": 153433, "total_delay_minutes": 0.0}
+delay_cause	WEATHER	{"contribution_pct": 0.0, "delayed_flights_with_positive_cause": 0, "delayed_flights_with_recorded_cause": 153433, "total_delay_minutes": 0.0}
